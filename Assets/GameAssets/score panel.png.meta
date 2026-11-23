@@ -1,0 +1,1820 @@
+fileFormatVersion: 2
+guid: 0ff8faf1a32830a438c05224e6b47811
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8353722311715109906
+    second: score panel_0
+  - first:
+      213: 697233339254593953
+    second: score panel_1
+  - first:
+      213: -1651892537178444758
+    second: score panel_2
+  - first:
+      213: 2684306488837183712
+    second: score panel_3
+  - first:
+      213: 1830233456312191154
+    second: score panel_4
+  - first:
+      213: -8044966919447081570
+    second: score panel_5
+  - first:
+      213: -2247591164279275616
+    second: score panel_6
+  - first:
+      213: 117467552075752967
+    second: score panel_7
+  - first:
+      213: 8177553681959730313
+    second: score panel_8
+  - first:
+      213: -5732041321690696732
+    second: score panel_9
+  - first:
+      213: -2638022870623931065
+    second: score panel_10
+  - first:
+      213: -3412433885467913149
+    second: score panel_11
+  - first:
+      213: 757004436948537667
+    second: score panel_12
+  - first:
+      213: -6462134154675452533
+    second: score panel_13
+  - first:
+      213: 3012053806653022543
+    second: score panel_14
+  - first:
+      213: 9222476074887664313
+    second: score panel_15
+  - first:
+      213: -4193796485946378679
+    second: score panel_16
+  - first:
+      213: 7323748745759272764
+    second: score panel_17
+  - first:
+      213: -5083031556077652480
+    second: score panel_18
+  - first:
+      213: -5218065284025011868
+    second: score panel_19
+  - first:
+      213: -9135529775616128190
+    second: score panel_20
+  - first:
+      213: 5576891250462533157
+    second: score panel_21
+  - first:
+      213: 6757896271651452000
+    second: score panel_22
+  - first:
+      213: -7864704635560359127
+    second: score panel_23
+  - first:
+      213: 6893790459064223224
+    second: score panel_24
+  - first:
+      213: 4697074068107393820
+    second: score panel_25
+  - first:
+      213: 8806505824139990443
+    second: score panel_26
+  - first:
+      213: -2633530407828398513
+    second: score panel_27
+  - first:
+      213: -8179413865964974532
+    second: score panel_28
+  - first:
+      213: -6881696360313846788
+    second: score panel_29
+  - first:
+      213: -3813249575516606357
+    second: score panel_30
+  - first:
+      213: 6735810292800068968
+    second: score panel_31
+  - first:
+      213: -3023073786744028160
+    second: score panel_32
+  - first:
+      213: -3392710204788204831
+    second: score panel_33
+  - first:
+      213: -6532359214637841096
+    second: score panel_34
+  - first:
+      213: -1772656389827859606
+    second: score panel_35
+  - first:
+      213: -968266240607460122
+    second: score panel_36
+  - first:
+      213: -2401187238161401002
+    second: score panel_37
+  - first:
+      213: -5708174655291044689
+    second: score panel_38
+  - first:
+      213: 4941878879865070796
+    second: score panel_39
+  - first:
+      213: -2418614685512048485
+    second: score panel_40
+  - first:
+      213: -7718887087229567566
+    second: score panel_41
+  - first:
+      213: -277467129008654087
+    second: score panel_42
+  - first:
+      213: -4657808594206891286
+    second: score panel_43
+  - first:
+      213: 8927235723076823023
+    second: score panel_44
+  - first:
+      213: 5831853206050762098
+    second: score panel_45
+  - first:
+      213: 2157515140672440986
+    second: score panel_46
+  - first:
+      213: 3912588438411357603
+    second: score panel_47
+  - first:
+      213: 1122643720250749114
+    second: score panel_48
+  - first:
+      213: 1783954225113935295
+    second: score panel_49
+  - first:
+      213: -5722153406784499793
+    second: score panel_50
+  - first:
+      213: -2017758343211961401
+    second: score panel_51
+  - first:
+      213: -2529996903127002685
+    second: score panel_52
+  - first:
+      213: 7897147327296432912
+    second: score panel_53
+  - first:
+      213: 538898513569327479
+    second: score panel_54
+  - first:
+      213: 1570800559821985567
+    second: score panel_55
+  - first:
+      213: -5924148333985602187
+    second: score panel_56
+  - first:
+      213: 6630875074834916480
+    second: score panel_57
+  - first:
+      213: -8012851095633027392
+    second: score panel_58
+  - first:
+      213: 5469661575344128806
+    second: score panel_59
+  - first:
+      213: 9161978250217810760
+    second: score panel_60
+  - first:
+      213: 3201974559017460449
+    second: score panel_61
+  - first:
+      213: -6652221713615998374
+    second: score panel_62
+  - first:
+      213: -4426151992102741747
+    second: score panel_63
+  - first:
+      213: 6443916824120042590
+    second: score panel_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: score panel_0
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 651
+        width: 227
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cb80ebe226ee370800000000000000
+      internalID: 8353722311715109906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_1
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 706
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a954d727021da900800000000000000
+      internalID: 697233339254593953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_2
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 644
+        width: 87
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c2c525d7c4319e0800000000000000
+      internalID: -1651892537178444758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_3
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 683
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e89a6f8782904520800000000000000
+      internalID: 2684306488837183712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_4
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 651
+        width: 41
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8068ba1ab466910800000000000000
+      internalID: 1830233456312191154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_5
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 693
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d8698f5398a5090800000000000000
+      internalID: -8044966919447081570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_6
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 696
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afb3dc8eb3fec0e0800000000000000
+      internalID: -2247591164279275616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_7
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 642
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7062c12cd1451a100800000000000000
+      internalID: 117467552075752967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_8
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 707
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cb5e84fb18c7170800000000000000
+      internalID: 8177553681959730313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_9
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 675
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3f3ce99c2b370b0800000000000000
+      internalID: -5732041321690696732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_10
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 675
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745ba1f0d2cd36bd0800000000000000
+      internalID: -2638022870623931065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_11
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 694
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344dd25067994a0d0800000000000000
+      internalID: -3412433885467913149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_12
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 642
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34156bd468b618a00800000000000000
+      internalID: 757004436948537667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_13
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 655
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8586a36933e156a0800000000000000
+      internalID: -6462134154675452533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_14
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 679
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41aae58af6fcc920800000000000000
+      internalID: 3012053806653022543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_15
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 689
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2d7399021dcff70800000000000000
+      internalID: 9222476074887664313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_16
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 673
+        width: 92
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94672e2d054acc5c0800000000000000
+      internalID: -4193796485946378679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_17
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 685
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fa13f6eae23a560800000000000000
+      internalID: 7323748745759272764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_18
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 687
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006f3e51bb17579b0800000000000000
+      internalID: -5083031556077652480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_19
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 675
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46134ea4545b597b0800000000000000
+      internalID: -5218065284025011868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_20
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 675
+        width: 59
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b85693214183180800000000000000
+      internalID: -9135529775616128190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_21
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 675
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526adce6b09156d40800000000000000
+      internalID: 5576891250462533157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_22
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 671
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064b8bcaaded8cd50800000000000000
+      internalID: 6757896271651452000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_23
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 677
+        width: 49
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b8e0e8dc4fad290800000000000000
+      internalID: -7864704635560359127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_24
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 679
+        width: 52
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5008cc5e9abaf50800000000000000
+      internalID: 6893790459064223224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_25
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 678
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b7d319afb5f2140800000000000000
+      internalID: 4697074068107393820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_26
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 675
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5d540636ef63a70800000000000000
+      internalID: 8806505824139990443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_27
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 675
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ed2301c02d37bd0800000000000000
+      internalID: -2633530407828398513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_28
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 670
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ec040ec62ec7e80800000000000000
+      internalID: -8179413865964974532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_29
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 675
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3056ffe9d4f70a0800000000000000
+      internalID: -6881696360313846788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_30
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 678
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b607c6be6bd941bc0800000000000000
+      internalID: -3813249575516606357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_31
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 661
+        width: 79
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d94c006c76a7d50800000000000000
+      internalID: 6735810292800068968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_32
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 645
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004c35b6862eb06d0800000000000000
+      internalID: -3023073786744028160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_33
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 649
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea91c94b0caae0d0800000000000000
+      internalID: -3392710204788204831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_34
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 651
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835034a77e56855a0800000000000000
+      internalID: -6532359214637841096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_35
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 21
+        width: 2040
+        height: 611
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6beb77c7624667e0800000000000000
+      internalID: -1772656389827859606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_36
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 629
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4e698fbf60092f0800000000000000
+      internalID: -968266240607460122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_37
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 614
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b303ecde44daed0800000000000000
+      internalID: -2401187238161401002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_38
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 423
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac4d7be46d78c0b0800000000000000
+      internalID: -5708174655291044689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_39
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 419
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4ec5578a4159440800000000000000
+      internalID: 4941878879865070796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_40
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 405
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90e28502ca5f6ed0800000000000000
+      internalID: -2418614685512048485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_41
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 401
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdf450371101e490800000000000000
+      internalID: -7718887087229567566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_42
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 407
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f87792cd1d362cf0800000000000000
+      internalID: -277467129008654087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_43
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 283
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2698ef2c32c5fb0800000000000000
+      internalID: -4657808594206891286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_44
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 278
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7eb247799e3eb70800000000000000
+      internalID: 8927235723076823023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_45
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 248
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27de0e8a797eee050800000000000000
+      internalID: 5831853206050762098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_46
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 238
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ace45e69801fd10800000000000000
+      internalID: 2157515140672440986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_47
+      rect:
+        serializedVersion: 2
+        x: 2033
+        y: 230
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad2fc7747e4c4630800000000000000
+      internalID: 3912588438411357603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_48
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 130
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab07edaf38e649f00800000000000000
+      internalID: 1122643720250749114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_49
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 130
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd297b7ae0e1c810800000000000000
+      internalID: 1783954225113935295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_50
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 134
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf81563bc3d690b0800000000000000
+      internalID: -5722153406784499793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_51
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 130
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c335463a7b7ff3e0800000000000000
+      internalID: -2017758343211961401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_52
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 131
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1d64a9835a3ecd0800000000000000
+      internalID: -2529996903127002685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_53
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 122
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bed6e37ad489d60800000000000000
+      internalID: 7897147327296432912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_54
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 121
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7792947c75d8a7700800000000000000
+      internalID: 538898513569327479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_55
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 120
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f179c2569ca9cc510800000000000000
+      internalID: 1570800559821985567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_56
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 76
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575e01c4a7239cda0800000000000000
+      internalID: -5924148333985602187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_57
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 71
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084e689afb9950c50800000000000000
+      internalID: 6630875074834916480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_58
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 67
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce91b6e162acc090800000000000000
+      internalID: -8012851095633027392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_59
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6238df7293428eb40800000000000000
+      internalID: 5469661575344128806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_60
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b66142da2e52f70800000000000000
+      internalID: 9161978250217810760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_61
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 39
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2e21a85e2bf6c20800000000000000
+      internalID: 3201974559017460449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_62
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 31
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5237c0b89f8ea3a0800000000000000
+      internalID: -6652221713615998374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_63
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 32
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0914d4c6362392c0800000000000000
+      internalID: -4426151992102741747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: score panel_64
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54a6dfc5346d6950800000000000000
+      internalID: 6443916824120042590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      score panel_0: 8353722311715109906
+      score panel_1: 697233339254593953
+      score panel_10: -2638022870623931065
+      score panel_11: -3412433885467913149
+      score panel_12: 757004436948537667
+      score panel_13: -6462134154675452533
+      score panel_14: 3012053806653022543
+      score panel_15: 9222476074887664313
+      score panel_16: -4193796485946378679
+      score panel_17: 7323748745759272764
+      score panel_18: -5083031556077652480
+      score panel_19: -5218065284025011868
+      score panel_2: -1651892537178444758
+      score panel_20: -9135529775616128190
+      score panel_21: 5576891250462533157
+      score panel_22: 6757896271651452000
+      score panel_23: -7864704635560359127
+      score panel_24: 6893790459064223224
+      score panel_25: 4697074068107393820
+      score panel_26: 8806505824139990443
+      score panel_27: -2633530407828398513
+      score panel_28: -8179413865964974532
+      score panel_29: -6881696360313846788
+      score panel_3: 2684306488837183712
+      score panel_30: -3813249575516606357
+      score panel_31: 6735810292800068968
+      score panel_32: -3023073786744028160
+      score panel_33: -3392710204788204831
+      score panel_34: -6532359214637841096
+      score panel_35: -1772656389827859606
+      score panel_36: -968266240607460122
+      score panel_37: -2401187238161401002
+      score panel_38: -5708174655291044689
+      score panel_39: 4941878879865070796
+      score panel_4: 1830233456312191154
+      score panel_40: -2418614685512048485
+      score panel_41: -7718887087229567566
+      score panel_42: -277467129008654087
+      score panel_43: -4657808594206891286
+      score panel_44: 8927235723076823023
+      score panel_45: 5831853206050762098
+      score panel_46: 2157515140672440986
+      score panel_47: 3912588438411357603
+      score panel_48: 1122643720250749114
+      score panel_49: 1783954225113935295
+      score panel_5: -8044966919447081570
+      score panel_50: -5722153406784499793
+      score panel_51: -2017758343211961401
+      score panel_52: -2529996903127002685
+      score panel_53: 7897147327296432912
+      score panel_54: 538898513569327479
+      score panel_55: 1570800559821985567
+      score panel_56: -5924148333985602187
+      score panel_57: 6630875074834916480
+      score panel_58: -8012851095633027392
+      score panel_59: 5469661575344128806
+      score panel_6: -2247591164279275616
+      score panel_60: 9161978250217810760
+      score panel_61: 3201974559017460449
+      score panel_62: -6652221713615998374
+      score panel_63: -4426151992102741747
+      score panel_64: 6443916824120042590
+      score panel_7: 117467552075752967
+      score panel_8: 8177553681959730313
+      score panel_9: -5732041321690696732
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
