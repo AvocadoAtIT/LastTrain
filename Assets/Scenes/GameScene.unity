@@ -4542,11 +4542,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5563196411874403368, guid: 74e0653f0dbda7a4caa1f8ebf875e604, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.35
+      value: -6.28
       objectReference: {fileID: 0}
     - target: {fileID: 5563196411874403368, guid: 74e0653f0dbda7a4caa1f8ebf875e604, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.67
+      value: -0.56
       objectReference: {fileID: 0}
     - target: {fileID: 5563196411874403368, guid: 74e0653f0dbda7a4caa1f8ebf875e604, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4995,11 +4995,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5563196411874403368, guid: 74e0653f0dbda7a4caa1f8ebf875e604, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.29
+      value: -6.75
       objectReference: {fileID: 0}
     - target: {fileID: 5563196411874403368, guid: 74e0653f0dbda7a4caa1f8ebf875e604, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.79
+      value: 3.3
       objectReference: {fileID: 0}
     - target: {fileID: 5563196411874403368, guid: 74e0653f0dbda7a4caa1f8ebf875e604, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6678,7 +6678,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: ad90af7f1521d6d4f959c9927ad3c92c, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 0.552
+  m_Volume: 0.484
   m_Pitch: 1
   Loop: 1
   Mute: 0
